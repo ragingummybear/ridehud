@@ -4,3 +4,6 @@
 *.webm
 !sample/*
 __pycache__/
+
+# private drafts
+docs/linkedin-post.md
